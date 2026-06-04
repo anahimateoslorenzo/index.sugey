@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Sitio Web de Snoopy</title>
+</head>
+
+<body style="background-color: lightyellow; font-family: Arial;">
+
+<header>
+    <h1>Bienvenido al Mundo de Snoopy</h1>
+    <p>Un pequeño sitio web dedicado a <strong>Snoopy</strong>, el famoso perro de <em>Peanuts</em>.</p>
+    <hr>
+</header>
+
+<section>
+    <h2>¿Quién es Snoopy?</h2>
+    <p>Snoopy es un perro muy inteligente y soñador que vive con Charlie Brown.</p>
+    <br>
+
+    <img src="https://upload.wikimedia.org/wikipedia/en/5/53/Snoopy_Peanuts.png" width="200" alt="Snoopy">
+
+    <p>Visita la página oficial:</p>
+    <a href="https://www.peanuts.com" target="_blank">Ir a Peanuts</a>
+</section>
+
+<hr>
+
+<section>
+    <h2>Características de Snoopy</h2>
+
+    <ul>
+        <li>Imaginativo</li>
+        <li>Divertido</li>
+        <li>Aventurero</li>
+    </ul>
+
+    <h3>Cosas que le gustan</h3>
+
+    <ol>
+        <li>Dormir en su casita</li>
+        <li>Volar su avión imaginario</li>
+        <li>Comer galletas</li>
+    </ol>
+</section>
+
+<hr>
+
+<section>
+    <h2>Tabla de amigos</h2>
+
+    <table border="1">
+        <tr>
+            <th>Personaje</th>
+            <th>Relación</th>
+        </tr>
+
+        <tr>
+            <td>Charlie Brown</td>
+            <td>Dueño</td>
+        </tr>
+
+        <tr>
+            <td>Woodstock</td>
+            <td>Mejor amigo</td>
+        </tr>
+    </table>
+</section>
+
+<hr>
+
+<section>
+    <h2>Formulario de Fans de Snoopy</h2>
+
+    <form id="formularioFans">
+
+        <label>1. ¿Cuál es tu nombre?</label><br>
+        <input type="text" placeholder="Escribe tu nombre" required>
+        <br><br>
+
+        <label>2. ¿Cuántos años tienes?</label><br>
+        <input type="number" required>
+        <br><br>
+
+        <label>3. ¿Te gusta Snoopy?</label><br>
+        <input type="radio" name="gusta" required> Sí
+        <input type="radio" name="gusta"> No
+        <br><br>
+
+        <label>4. ¿Quién es el dueño de Snoopy?</label><br>
+        <input type="text" required>
+        <br><br>
+
+        <label>5. ¿Quién es el mejor amigo de Snoopy?</label><br>
+        <input type="text" required>
+        <br><br>
+
+        <label>6. ¿Qué animal es Snoopy?</label><br>
+        <select required>
+            <option value="">Selecciona una opción</option>
+            <option>Perro</option>
+            <option>Gato</option>
+            <option>Ave</option>
+            <option>Conejo</option>
+        </select>
+        <br><br>
+
+        <label>7. ¿Cuál es tu característica favorita de Snoopy?</label><br>
+        <input type="checkbox"> Divertido
+        <input type="checkbox"> Imaginativo
+        <input type="checkbox"> Aventurero
+        <br><br>
+
+        <label>8. ¿Qué le gusta hacer a Snoopy?</label><br>
+        <input type="text" required>
+        <br><br>
+
+        <label>9. ¿Has visto caricaturas de Snoopy?</label><br>
+        <input type="radio" name="visto" required> Sí
+        <input type="radio" name="visto"> No
+        <br><br>
+
+        <label>10. ¿Qué calificación le das a Snoopy?</label><br>
+        <select required>
+            <option value="">Selecciona</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+        </select>
+        <br><br>
+
+        <label>11. Escribe un mensaje para Snoopy:</label><br>
+        <textarea rows="4" cols="40" required></textarea>
+        <br><br>
+
+        <button type="submit">Enviar</button>
+
+    </form>
+
+    <p id="mensaje" style="color:green; font-weight:bold;"></p>
+
+</section>
+
+<hr>
+
+<div>
+    <p>Dato curioso: <strong>Snoopy</strong> muchas veces imagina ser un piloto.</p>
+</div>
+
+<footer>
+    <p>Derechos reservados 2026</p>
+    <p>Sitio creado sobre Snoopy</p>
+</footer>
+
+<script>
+document.getElementById("formularioFans").addEventListener("submit", function(event) {
+    event.preventDefault();
+    document.getElementById("mensaje").innerHTML =
+    "¡Formulario enviado correctamente!";
+    this.reset();
+});
+</script>
+
+</body>
+</html>
